@@ -53,7 +53,7 @@
     "ts-jest": "^26.4.4",
     "ts-node": "^8.1.0",
     "tsconfig-paths": "^3.8.0",
-    "typewriter": "^7.3.0"
+    "typewriter": "^9.0.0"
   },
   "dependencies": {
     "@hapi/joi": "^15.1.1",
